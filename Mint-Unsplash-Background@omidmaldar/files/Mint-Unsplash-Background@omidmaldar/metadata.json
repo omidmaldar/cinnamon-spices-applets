@@ -1,6 +1,7 @@
 {
     "uuid": "Mint-Unsplash-Background@omidmaldar",
     "name": "Mint Unsplash Background",
-    "description": "Click and change your Mint background image with a random photo originated from Unsplash.com ",
+    "description": "Change your Mint desktop wallpaper with a single click.",
+    "version": "2.0.0",
     "max-instances": "-1"
 }
